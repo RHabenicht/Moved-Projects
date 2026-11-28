@@ -1,6 +1,6 @@
 # Projects on SourceForge
 
-This is the single GitHub directory for NightLife's projects hosted or backed up on SourceForge. It contains links, not duplicate project code or installers.
+This is the single GitHub directory for NightLife's projects backed up on SourceForge. It contains links, not duplicate project code or installers.
 
 ## Project directory
 
