@@ -11,7 +11,7 @@ This is the single GitHub directory for NightLife's projects backed up on Source
 | GameName | [Project, code and downloads](https://sourceforge.net/projects/gamename-nightlife/) | Moved; former GitHub repository removed |
 | Namebot | [Project and code](https://sourceforge.net/projects/namebot-nightlife/) | Verified source backup; GitHub remains active |
 | NSRCG II | [Project, code and downloads](https://sourceforge.net/projects/nsrcg-ii/) | Discontinued; historical archive only. Continued development is under [RunnerForge](https://sourceforge.net/projects/runnerforge/). |
-| RunnerForge | [Project, code and downloads](https://sourceforge.net/projects/runnerforge/) | Official development and distribution home; GitHub retained as a historical reference. Next release pending final assembly and testing. |
+| RunnerForge | [Project, code and downloads](https://sourceforge.net/projects/runnerforge/) | Equal active project platforms: [GitHub](https://github.com/RHabenicht/RunnerForge) and SourceForge. Next synchronized release pending final assembly and testing. |
 | SR1e-3eGamebot | [Project and code](https://sourceforge.net/projects/sr1e-3e-gamebot/) | Verified master and Python-port branch backups; GitHub remains active |
 | The Shop | [Project, code and downloads](https://sourceforge.net/projects/the-shop-nightlife/) | Verified source, published release, and preserved installer-artifact backups; GitHub remains active |
 | TimeStamps | [Project, code and downloads](https://sourceforge.net/projects/timestamps-nightlife/) | Verified source backup, all five branches, and preserved corrected 2.5 installer; GitHub remains active |
