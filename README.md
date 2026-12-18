@@ -7,8 +7,8 @@ This is the single GitHub directory for NightLife's projects backed up on Source
 | Project | SourceForge home | Status |
 | --- | --- | --- |
 | Aklo-The-Old-Tongue | [Project and code](https://sourceforge.net/projects/aklo-the-old-tongue/) | Verified source backup; GitHub remains active |
-| CCOC-v2 | [Project, code and downloads](https://sourceforge.net/projects/ccoc-v2/) | Moved; former GitHub repository removed |
-| GameName | [Project, code and downloads](https://sourceforge.net/projects/gamename-nightlife/) | Moved; former GitHub repository removed |
+| CCOC-v2 | [Project, code and downloads](https://sourceforge.net/projects/ccoc-v2/) | Verified source backup; GitHub remains active |
+| GameName | [Project, code and downloads](https://sourceforge.net/projects/gamename-nightlife/) |Verified source backup; GitHub remains active |
 | Namebot | [Project and code](https://sourceforge.net/projects/namebot-nightlife/) | Verified source backup; GitHub remains active |
 | NSRCG II | [Project, code and downloads](https://sourceforge.net/projects/nsrcg-ii/) | Discontinued; historical archive only. Continued development is under [RunnerForge](https://sourceforge.net/projects/runnerforge/). |
 | RunnerForge | [Project, code and downloads](https://sourceforge.net/projects/runnerforge/) | Equal active project platforms: [GitHub](https://github.com/RHabenicht/RunnerForge) and SourceForge. Next synchronized release pending final assembly and testing. |
